@@ -40,7 +40,7 @@ export default function Navbar() {
               AM
             </div>
             <span className="text-lg font-bold tracking-tight hidden sm:inline">
-              ALEX MERCER
+              JACK HAMMER
             </span>
           </a>
 

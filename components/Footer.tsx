@@ -51,7 +51,7 @@ export default function Footer() {
                 AM
               </div>
               <span className="text-lg font-bold tracking-tight">
-                ALEX MERCER
+                JACK HAMMER
               </span>
             </div>
             <p className="text-muted text-sm leading-relaxed mb-6 max-w-sm">
@@ -99,7 +99,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="pt-8 border-t border-dark-border flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-muted/60">
-            &copy; {new Date().getFullYear()} Alex Mercer Fitness. All rights
+            &copy; {new Date().getFullYear()} Jack Hammer Fitness. All rights
             reserved.
           </p>
           <div className="flex items-center gap-3">

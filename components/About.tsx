@@ -27,7 +27,7 @@ export default function About() {
             <div className="relative aspect-[4/5] rounded-2xl overflow-hidden">
               <img
                 src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80"
-                alt="Alex Mercer - Personal Trainer"
+                alt="Jack Hammer - Personal Trainer"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-dark/60 via-transparent to-transparent" />
@@ -52,7 +52,7 @@ export default function About() {
             </span>
             <h2 className="text-4xl sm:text-5xl font-black leading-tight mb-6">
               Meet{" "}
-              <span className="gradient-text">Alex Mercer</span>
+              <span className="gradient-text">Jack Hammer</span>
             </h2>
             <div className="space-y-4 text-muted leading-relaxed text-base">
               <p>

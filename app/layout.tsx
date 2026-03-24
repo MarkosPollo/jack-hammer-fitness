@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Alex Mercer Fitness | Elite Personal Training in NYC",
+  title: "Jack Hammer Fitness | Elite Personal Training in NYC",
   description:
     "Transform your body with NYC's #1 rated personal trainer. NASM-certified, ex-military discipline, 500+ clients transformed. Book your free consultation today.",
   keywords: [
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "nutrition planning",
   ],
   openGraph: {
-    title: "Alex Mercer Fitness | Elite Personal Training",
+    title: "Jack Hammer Fitness | Elite Personal Training",
     description: "Transform your body with NYC's #1 rated personal trainer.",
     type: "website",
   },
